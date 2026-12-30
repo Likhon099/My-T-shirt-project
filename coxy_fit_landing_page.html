@@ -21,12 +21,25 @@ footer{background:#123f4e;color:#fff;padding:28px 7%;display:flex;justify-conten
 #lightbox{display:none;position:fixed;inset:0;background:#071c22ed;z-index:9;align-items:center;justify-content:center;padding:20px}#lightbox img{max-width:min(90vw,850px);max-height:85vh;object-fit:contain;border-radius:12px}#lightbox button{position:absolute;top:20px;right:25px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.product img{height:230px}.hero{min-height:390px}}
 @media(max-width:600px){.topbar{height:66px;padding:0 5%}.logo{font-size:24px}nav{display:none}.topbar>.btn{padding:10px 14px;font-size:12px}.hero{min-height:390px;padding:40px 6%;background-position:62% center}.hero p{font-size:16px}.section{padding:42px 5%}.section-head h2{font-size:29px}.grid{gap:11px}.product img{height:175px}.product-info{padding:12px 7px}.product h3{font-size:13px;line-height:1.35}.price{font-size:20px}.order{font-size:11px;padding:9px 10px}footer{padding:24px 5%;align-items:flex-start;flex-direction:column}}
+.owner{padding:58px 8%;background:#fbf6ef}
+.owner-card{max-width:980px;margin:0 auto;background:#fff;border-radius:24px;box-shadow:0 10px 28px rgba(18,72,90,.08);padding:28px;display:flex;gap:28px;align-items:center}
+.owner-photo{width:180px;height:180px;border-radius:22px;object-fit:cover;flex:0 0 180px;background:#dbe7e8}
+.owner-kicker{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6b8a91;margin-bottom:8px}
+.owner-card h2{margin:0 0 6px;font-size:34px;color:#16343b}
+.owner-role{margin:0 0 14px;color:var(--muted);font-size:15px;font-weight:600}
+.owner-bio{margin:0 0 18px;color:#5f6f74;line-height:1.75;font-size:15px;max-width:620px}
+.owner-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.owner-detail{font-size:14px;color:#31464d;line-height:1.6}
+.owner-detail span{display:block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#7a8c90;margin-bottom:2px}
+.owner-detail a{color:#16809a;font-weight:600}
+@media (max-width:900px){.owner-card{flex-direction:column;align-items:flex-start}.owner-photo{width:160px;height:160px;flex-basis:auto}.owner-details{grid-template-columns:1fr}}
+@media (max-width:560px){.owner{padding:42px 5%}.owner-card{padding:20px}.owner-card h2{font-size:28px}.owner-bio{font-size:14px}}
 </style>
 </head>
 <body>
 <header class="topbar">
  <a class="logo" href="#">🌴 Coxy Fit</a>
- <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a></nav>
+ <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#owner">Owner</a></nav>
  <a class="btn" href="tel:01XXXXXXXXX">☎ Call Now</a>
 </header>
 <main>
@@ -43,6 +56,23 @@ footer{background:#123f4e;color:#fff;padding:28px 7%;display:flex;justify-conten
  </div>
 </section>
 <section class="about" id="about"><h2>Made for your beach days.</h2><p>Take a little piece of Cox's Bazar home with you. Find an easy, comfortable tee for your next seaside memory.</p></section>
+<section class="owner" id="owner">
+ <div class="owner-card">
+  <img class="owner-photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&h=600&q=80&face" alt="Portrait of Coxy Fit owner" loading="lazy">
+  <div class="owner-copy">
+   <div class="owner-kicker">Meet the Owner</div>
+   <h2>Arman Rahman</h2>
+   <p class="owner-role">Founder &amp; Owner, Coxy Fit</p>
+   <p class="owner-bio">Arman started Coxy Fit to capture the easy, sunny spirit of Cox's Bazar in comfortable everyday tees. He personally looks after product quality and customer orders so every beach memory feels special.</p>
+   <div class="owner-details">
+    <div class="owner-detail"><span>Phone</span><a href="tel:+8801712345678">+880 1712-345678</a></div>
+    <div class="owner-detail"><span>Email</span><a href="mailto:arman@coxyfit.example">arman@coxyfit.example</a></div>
+    <div class="owner-detail"><span>Location</span>Kolatoli Road, Cox's Bazar, Bangladesh</div>
+    <div class="owner-detail"><span>Available</span>Sat - Thu, 10:00 AM - 8:00 PM</div>
+   </div>
+  </div>
+ </div>
+</section>
 </main>
 <footer><div><div class="foot-logo">🌴 Coxy Fit</div><div class="foot-small">Made for your beach days.</div></div><div class="footer-right">Cox's Bazar, Bangladesh</div></footer>
 <div id="lightbox" onclick="this.style.display='none'"><button aria-label="Close">×</button><img id="zoomed" alt="Enlarged T-shirt"></div>
